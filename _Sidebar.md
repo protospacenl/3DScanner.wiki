@@ -1,6 +1,6 @@
 # Jozua server
-* [Installing Jozua server on windows](Installing-Jozua-server-on-Windows)
-* [Starting Jozua server on windows](Start-the-Jozua-server-on-windows)
+* [Installing Jozua server on windows](Installing-Jozua-server)
+* [Starting Jozua server on windows](Start-the-Jozua-server)
 
 # Jozua client
 * [Starting / stopping the client locally](Starting---stopping-the-client-locally)
