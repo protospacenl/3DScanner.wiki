@@ -1,14 +1,18 @@
 # Install prerequisites
 
-* [python3](https://www.python.org/ftp/python/3.6.6/python-3.6.6-amd64.exe)
+* Install [python3](https://www.python.org/ftp/python/3.6.6/python-3.6.6-amd64.exe)
 
-# Install python dependencies
+When installing python make sure _pip_ is selected for install and the option _add python to PATH_ is checked!
 
-    cd host\server
-    pip3 install -r requirements.txt
+# Install dependencies
+
+From the directory `host\server` run `install_dependencies.bat`
 
 # Run program
 
-    cd host\server
+Or doubleclick `server.py`
+
+or from from the command prompt within the `host\server` directory run
+
     python server.py
-Or doubleclick `server.py` 
+ 
