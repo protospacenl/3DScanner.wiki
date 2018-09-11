@@ -4,3 +4,6 @@
 
 # Jozua client
 * [Starting / stopping the client locally](Starting---stopping-the-client-locally)
+
+# Development
+* [Adding an SSH key for client access](adding-client-ssh-keys)
