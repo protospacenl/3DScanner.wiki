@@ -32,7 +32,7 @@ The configuration file format is [JSON](https://en.wikipedia.org/wiki/JSON).
 }
 ```
 
-## Camera
+## Section: Camera
 The camera section can contain multiple camera configurations. Current scanner version only has one camera per module hence only the first camera configuration is used. Most parameters directly relate to the [piCamera](https://picamera.readthedocs.io) python library used and can be found in the relevant section of the [picamera API description](https://picamera.readthedocs.io/en/release-1.13/api_camera.html).
 
 Entries not part of the API are described below.
@@ -52,7 +52,7 @@ Determines the resolution of the preview capture
 
 The delay in between multiple captures
 
-## Capture
+## Section: Capture
 These contain the configurable parameters related to the photo capture process.
 
 ### path
