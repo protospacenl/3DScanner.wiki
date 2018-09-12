@@ -8,3 +8,5 @@
 # Development
 * [Adding an SSH key for client access](adding-client-ssh-keys)
 * [Client configuration file](client-configuration-file)
+  * [Camera](Client-configuration-file#section-camera)
+  * [Capture](Client-configuration-file#section-capture)
