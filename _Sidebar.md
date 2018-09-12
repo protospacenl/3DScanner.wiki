@@ -6,6 +6,7 @@
 * [Starting / stopping the client locally](Starting---stopping-the-client-locally)
 
 # Development
+* [Development installation](installing-Jozua-server-for-development)
 * [Adding an SSH key for client access](adding-client-ssh-keys)
 * [Client configuration file](client-configuration-file)
   * [Camera](Client-configuration-file#section-camera)
