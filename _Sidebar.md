@@ -7,3 +7,4 @@
 
 # Development
 * [Adding an SSH key for client access](adding-client-ssh-keys)
+* [Client configuration file](client-configuration-file)
